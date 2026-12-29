@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habesha Beer & Brewing Heritage</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1c1917 0%, #292524 100%);
+            color: #fafaf9;
+            line-height: 1.7;
+        }
+        header {
+            background-color: rgba(12, 10, 9, 0.9);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #d97706;
+        }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #f59e0b; letter-spacing: 1px; }
+        .hero {
+            text-align: center;
+            padding: 75px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .hero h1 { font-size: 2.8rem; margin-bottom: 15px; color: #ffffff; }
+        .hero p { font-size: 1.15rem; color: #d6d3d1; margin-bottom: 25px; }
+        .badge {
+            display: inline-block;
+            background-color: #f59e0b;
+            color: #1c1917;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px 10%;
+        }
+        .card {
+            background-color: #292524;
+            border: 1px solid #44403c;
+            border-top: 4px solid #f59e0b;
+            border-radius: 10px;
+            padding: 25px;
+            width: 280px;
+            text-align: left;
+        }
+        .card h3 { color: #f59e0b; margin-bottom: 10px; font-size: 1.2rem; }
+        .card p { font-size: 0.95rem; color: #e7e5e4; }
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+            border-top: 1px solid #44403c;
+            color: #a8a29e;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">HABESHA BREW</div>
+        <div>Ethiopian Brewing Tradition</div>
+    </header>
+
+    <section class="hero">
+        <h1>The Spirit of Habesha Beer</h1>
+        <p>From ancient home-brewed Tella made with toasted barley and Gesho leaves to world-renowned modern Ethiopian lagers, discover a rich culture of hospitality and craftsmanship.</p>
+        <div class="badge">Pure Highland Water &amp; Heritage</div>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Traditional Tella</h3>
+            <p>Brewed at home for celebrations and holidays using barley, sorghum, and Gesho (buckthorn) for a unique smoky flavor.</p>
+        </div>
+        <div class="card">
+            <h3>Habesha Cold Gold</h3>
+            <p>Crafted in Debre Birhan using pure mountain water and roasted malt, delivering a crisp and refreshing golden lager.</p>
+        </div>
+        <div class="card">
+            <h3>St. George Brewery</h3>
+            <p>Established in 1922 in Addis Ababa, standing as Ethiopia's oldest brewery and an icon of local heritage.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Hosted on AWS EC2 &amp; Apache | Version Controlled with GitHub</p>
+    </footer>
+</body>
+</html>
